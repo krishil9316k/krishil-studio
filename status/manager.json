@@ -1,7 +1,155 @@
 {
-  "last_run": "2026-11-29T05:59+05:30",
-  "routed": [],
-  "held": [],
-  "errors": [],
+  "last_run": "2026-11-29T14:08+05:30",
+  "routed": [
+    {
+      "id": "202611291128250",
+      "to": [
+        "instagram",
+        "whatsapp"
+      ],
+      "category": "stationery_product"
+    },
+    {
+      "id": "202611291128291",
+      "to": [
+        "instagram",
+        "whatsapp"
+      ],
+      "category": "stationery_product"
+    },
+    {
+      "id": "202611291128322",
+      "to": [
+        "instagram",
+        "whatsapp"
+      ],
+      "category": "stationery_product"
+    },
+    {
+      "id": "202611291128374",
+      "to": [
+        "instagram",
+        "whatsapp"
+      ],
+      "category": "stationery_product"
+    },
+    {
+      "id": "202611291128415",
+      "to": [
+        "instagram",
+        "whatsapp"
+      ],
+      "category": "stationery_product"
+    },
+    {
+      "id": "202611291128446",
+      "to": [
+        "instagram",
+        "whatsapp"
+      ],
+      "category": "stationery_product"
+    },
+    {
+      "id": "202611291128477",
+      "to": [
+        "instagram",
+        "whatsapp"
+      ],
+      "category": "stationery_product"
+    },
+    {
+      "id": "202611291128498",
+      "to": [
+        "instagram",
+        "whatsapp"
+      ],
+      "category": "stationery_product"
+    },
+    {
+      "id": "202611291128529",
+      "to": [
+        "instagram",
+        "whatsapp"
+      ],
+      "category": "stationery_product"
+    },
+    {
+      "id": "2026112911285510",
+      "to": [
+        "instagram",
+        "whatsapp"
+      ],
+      "category": "stationery_product"
+    },
+    {
+      "id": "2026112911285811",
+      "to": [
+        "instagram",
+        "whatsapp"
+      ],
+      "category": "stationery_product"
+    },
+    {
+      "id": "2026112911290112",
+      "to": [
+        "instagram",
+        "whatsapp"
+      ],
+      "category": "stationery_product"
+    },
+    {
+      "id": "2026112911290313",
+      "to": [
+        "instagram",
+        "whatsapp"
+      ],
+      "category": "stationery_product"
+    },
+    {
+      "id": "2026112911290614",
+      "to": [
+        "instagram"
+      ],
+      "category": "printing_sample"
+    },
+    {
+      "id": "2026112911290915",
+      "to": [
+        "instagram",
+        "whatsapp"
+      ],
+      "category": "stationery_product"
+    },
+    {
+      "id": "2026112911291216",
+      "to": [
+        "instagram"
+      ],
+      "category": "printing_sample"
+    },
+    {
+      "id": "2026112911291818",
+      "to": [
+        "instagram"
+      ],
+      "category": "printing_sample"
+    }
+  ],
+  "held": [
+    {
+      "id": "202611291128353",
+      "file": "media/originals/202611291128353__WhatsApp_Image_2026-11-29_at_11.27.00_AM__2_.jpeg",
+      "reason": "A person's face is visible in the background and no note says they agreed."
+    },
+    {
+      "id": "2026112911291517",
+      "file": "media/originals/2026112911291517__WhatsApp_Image_2026-11-29_at_11.27.08_AM__2_.jpeg",
+      "reason": "a person's face is the main subject and no note says they agreed"
+    }
+  ],
+  "errors": [
+    "2026112911292119__WhatsApp_Video_2026-11-29_at_11.26.59_AM.mp4: could not open this file ([Errno 2] No such file or directory: 'ffmpeg')",
+    "2026112911292520__WhatsApp_Video_2026-11-29_at_11.27.04_AM.mp4: could not open this file ([Errno 2] No such file or directory: 'ffmpeg')"
+  ],
   "ai": "connected"
 }
