@@ -21,8 +21,8 @@
     "#JunagadhStationery",
     "#CuteStationery"
   ],
-  "status": "approved",
-  "slot": null,
+  "status": "scheduled",
+  "slot": "2026-11-30T13:00+05:30",
   "attempts": 0,
   "ai_note": "",
   "prepared": "2026-11-29T14:09+05:30"

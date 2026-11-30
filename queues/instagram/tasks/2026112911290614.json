@@ -20,8 +20,8 @@
     "#junagadh",
     "#GTAVI"
   ],
-  "status": "approved",
-  "slot": null,
+  "status": "scheduled",
+  "slot": "2026-12-01T08:30+05:30",
   "attempts": 0,
   "ai_note": "",
   "prepared": "2026-11-29T14:11+05:30"
