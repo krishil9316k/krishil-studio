@@ -20,9 +20,11 @@
     "#junagadh",
     "#GTAVI"
   ],
-  "status": "scheduled",
+  "status": "published",
   "slot": "2026-12-01T09:44+05:30",
   "attempts": 0,
   "ai_note": "",
-  "prepared": "2026-11-29T14:11+05:30"
+  "prepared": "2026-11-29T14:11+05:30",
+  "ig_media_id": "18173108374468677",
+  "published": "2026-12-01T09:46+05:30"
 }
