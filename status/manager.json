@@ -1,31 +1,6 @@
 {
-  "last_run": "2026-12-01T16:13+05:30",
-  "routed": [
-    {
-      "id": "202612010942023",
-      "to": [
-        "instagram",
-        "whatsapp"
-      ],
-      "category": "stationery_product"
-    },
-    {
-      "id": "202612010942074",
-      "to": [
-        "instagram",
-        "whatsapp"
-      ],
-      "category": "stationery_product"
-    },
-    {
-      "id": "202612010942125",
-      "to": [
-        "instagram",
-        "whatsapp"
-      ],
-      "category": "stationery_product"
-    }
-  ],
+  "last_run": "2026-12-02T14:20+05:30",
+  "routed": [],
   "held": [],
   "errors": [
     "2026112911292119__WhatsApp_Video_2026-11-29_at_11.26.59_AM.mp4: could not open this file ([Errno 2] No such file or directory: 'ffmpeg')",
