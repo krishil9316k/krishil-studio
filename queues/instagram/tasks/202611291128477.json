@@ -20,9 +20,11 @@
     "#junagadh",
     "#NarutoMerch"
   ],
-  "status": "scheduled",
+  "status": "published",
   "slot": "2026-12-05T08:30+05:30",
   "attempts": 0,
   "ai_note": "",
-  "prepared": "2026-11-29T14:10+05:30"
+  "prepared": "2026-11-29T14:10+05:30",
+  "ig_media_id": "18110469316984763",
+  "published": "2026-12-05T12:59+05:30"
 }
