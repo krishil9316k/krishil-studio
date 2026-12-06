@@ -20,9 +20,11 @@
     "#NarutoFan",
     "#StationeryLove"
   ],
-  "status": "scheduled",
+  "status": "published",
   "slot": "2026-12-06T08:30+05:30",
   "attempts": 0,
   "ai_note": "",
-  "prepared": "2026-11-29T14:10+05:30"
+  "prepared": "2026-11-29T14:10+05:30",
+  "ig_media_id": "17983493247131225",
+  "published": "2026-12-06T09:23+05:30"
 }
